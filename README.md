@@ -2,7 +2,7 @@
 
 I'm a passionate and aspiring **Full-Stack Developer** and **AI Enthusiast**, currently pursuing B.Tech in Computer Science at SRKR Engineering College. I enjoy solving problems, building intelligent web applications, and automating tasks to improve productivity.
 
-🔭 **Currently Working On:**  
+🔭 **Experience:**  
 - Developing automation tools for job search and data processing.  
 - Enhancing productivity apps and extensions as an intern at **TaskLabs**.
 
@@ -16,7 +16,7 @@ I'm a passionate and aspiring **Full-Stack Developer** and **AI Enthusiast**, cu
 - Resume screening/Job-matching systems
 
 💬 **Ask Me About:**  
-React | Node.js | Python | Resume bots | FastAPI | GitHub automation
+React | Node.js | Python | Resume bots | FastAPI | GitHub | LangChain | Generative AI | Agentic AI | Microservices | Docker
 
 ⚡ **Fun Fact:**  
 I once reduced resume screening workload by **85%** using an automation bot powered by Airtable and GPT!
